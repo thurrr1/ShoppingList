@@ -33,6 +33,7 @@ import com.example.shoppinglist.component.Title
 import com.example.shoppinglist.ui.theme.ShoppingListTheme
 
 
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
